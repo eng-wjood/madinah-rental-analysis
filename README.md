@@ -78,7 +78,7 @@ The investor top 10 stays the same across thresholds from 3 to 20 deals, which s
 
 **Option 2: Local Jupyter**
 ```bash
-git clone https://github.com/<your-username>/madinah-rental-analysis.git
+git clone https://github.com/eng-wjood/madinah-rental-analysis.git
 cd madinah-rental-analysis
 pip install -r requirements.txt
 jupyter notebook Madinah_Rental_Analysis.ipynb
@@ -118,4 +118,4 @@ madinah-rental-analysis/
 
 ## Author
 
-**[Your Name]** · [LinkedIn](https://linkedin.com/in/your-profile) · [Email](mailto:you@example.com)
+**[Eng Wjood]** · [Email](mailto:dev.wjood@gmail.com)
