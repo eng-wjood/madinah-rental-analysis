@@ -118,4 +118,4 @@ madinah-rental-analysis/
 
 ## Author
 
-**[Eng Wjood]** · [Email](mailto:dev.wjood@gmail.com)
+**Eng Wjood** · [Email](mailto:dev.wjood@gmail.com)
